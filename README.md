@@ -23,7 +23,7 @@ The plugin uses the AI Tutor API by Lumination AI, so it needs an AI Tutor API k
 2. Paste it in **Site administration > Plugins > Local plugins > Lumination AI Course Generator**.
 3. Click **Test connection**.
 
-Each generated lesson costs about $0.02, roughly $0.30 for a 20-lesson course. New accounts get $20 of free credits. Prices and credit details are at https://ai-tutor.ai/api/documentation.
+Each generated lesson costs about $0.02, roughly $0.30 for a 20-lesson course. New AI Tutor keys include trial credits. More credits are sold as packs on this plugin's Moodle Marketplace page (https://marketplace.moodle.com/plugins/local_lumination) and are added to the AI Tutor account that uses the buyer's email.
 
 ## Requirements
 

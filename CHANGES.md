@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.5.1 (2026-12-03)
+
+- Credits are now sold as packs on the Moodle Marketplace page; messages and docs that pointed to buying credits on ai-tutor.ai now point there.
+
 ## v0.5.0 (2026-10-22)
 
 - Works with the new Lumination AI Provider (Moodle 5.0+). When the provider is installed and enabled, the Course Generator uses its API key and base URL, and the settings page says so. Without it, nothing changes.
